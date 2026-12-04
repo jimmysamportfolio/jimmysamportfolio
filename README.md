@@ -1,6 +1,6 @@
 currently: 
  - founding software engineer @ Cedar AI Agents (a16z SR backed) 
- - currently reading about RLHF
+ - reading about RL
  - partnerships co-lead @ UBC BizTech
 
 formerly:
